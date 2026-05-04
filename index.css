@@ -1,0 +1,271 @@
+   * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #fafafa;
+            font-family: "Segoe UI", sans-serif;
+            color: #333;
+            /* line-height: 1.6; */
+        }
+
+        header {
+            background: #4b0082;
+            color: white;
+            padding: 20px 0;
+        } 
+
+        nav {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .dev {
+            font-size: 16px;
+            opacity: .8;
+            font-style: italic;
+        }
+
+        /* Main Styling */
+        main {
+            max-width: 90vw;
+            margin: 30px auto;
+            padding: 10px;
+        }
+
+        h1,
+        h2 {
+            color: #4b0082;
+            margin-bottom: 10px;
+        }
+
+        .intro p {
+            margin-bottom: 15px;
+            font-size: 17px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .demo-section p {
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        /* Demo Grid */
+        .container {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .box {
+            background: #e9e9e9;
+            height: 160px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+
+        .blue {
+            background: rgba(50, 80, 220, 0.4);
+            width: 100%;
+            height: 100%;
+            color: white;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.5s;
+        }
+
+        /* ————— Transform Effects ————— */
+        .scaleX {
+            transform: scaleX(1);
+        }
+
+        .box:hover .scaleX {
+            transform: scaleX(2);
+        }
+
+        .scaleY {
+            transform: scaleY(1);
+        }
+
+        .box:hover .scaleY {
+            transform: scaleY(2);
+        }
+
+        .scale {
+            transform: scale(1);
+        }
+
+        .box:hover .scale {
+            transform: scale(2);
+        }
+
+        .translateX {
+            transform: translateX(0);
+        }
+
+        .box:hover .translateX {
+            transform: translateX(2em);
+        }
+
+        .translateY {
+            transform: translateY(0);
+        }
+
+        .box:hover .translateY {
+            transform: translateY(2em);
+        }
+
+        .translate {
+            transform: translate(0, 0);
+        }
+
+        .box:hover .translate {
+            transform: translate(2em, 2em);
+        }
+
+        .rotateX {
+            transform: rotateX(0);
+        }
+
+        .box:hover .rotateX {
+            transform: rotateX(85deg);
+        }
+
+        .rotateY {
+            transform: rotateY(0);
+        }
+
+        .box:hover .rotateY {
+            transform: rotateY(85deg);
+        }
+
+        .rotate {
+            transform: rotate(0deg);
+        }
+
+        .box:hover .rotate {
+            transform: rotate(270deg);
+        }
+
+        .skewX {
+            transform: skewX(0);
+        }
+
+        .box:hover .skewX {
+            transform: skewX(30deg);
+        }
+
+        .skewY {
+            transform: skewY(0);
+        }
+
+        .box:hover .skewY {
+            transform: skewY(30deg);
+        }
+
+        .skew {
+            transform: skew(0, 0);
+        }
+
+        .box:hover .skew {
+            transform: skew(20deg, 20deg);
+        }
+
+        .translateZ {
+            transform: translateZ(0);
+        }
+
+        .box:hover .translateZ {
+            transform: rotate3d(1, 1, 1, 45deg) translateZ(20px);
+        }
+
+        .scale3d {
+            transform: scale3d(1, 1, 1);
+        }
+
+        .box:hover .scale3d {
+            transform: scale3d(1.4, 1.4, 1.4);
+        }
+
+        .translate3d {
+            transform: translate3d(0, 0, 0);
+        }
+
+        .box:hover .translate3d {
+            transform: translate3d(20px, 20px, 20px);
+        }
+
+        /* Links Section */
+        .links ul li {
+            margin-bottom: 10px;
+        }
+
+        .links a {
+            color: #4b0082;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #0c0c0c;
+            color: white;
+            padding: 25px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        footer p {
+            font-size: 18px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        footer ul {
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        footer ul li {
+            margin-bottom: 8px;
+        }
+
+        footer ul li a {
+            color: #e5d4ff;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        footer ul li a:hover {
+            text-decoration: underline;
+        }
+
+        footer .copyright {
+            margin-top: 20px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
